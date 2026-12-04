@@ -1,0 +1,27 @@
+{
+  "name": "bap-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quickstart": "tsx --env-file-if-exists=.env 01-quickstart.ts",
+    "puppeteer": "tsx --env-file-if-exists=.env 02-puppeteer.ts",
+    "bap": "tsx --env-file-if-exists=.env 03-bap.ts",
+    "recaptcha": "tsx --env-file-if-exists=.env 04-recaptcha.ts",
+    "yelp:puppeteer": "tsx --env-file-if-exists=.env 05-yelp-puppeteer.ts",
+    "yelp:bap": "tsx --env-file-if-exists=.env 06-yelp-bap.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "dependencies": {
+    "@browserless.io/bap-ts": "^2.3.0",
+    "puppeteer-core": "^26.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
