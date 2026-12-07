@@ -24,6 +24,7 @@ Source code to accompany our YouTube video series. Find the script mentioned in 
 | News Scraper — daily briefing with Claude Scheduler | [`news-scraper/`](./news-scraper) | `/chromium/stealth` |
 | OS Emulation — one param for a full device identity | [`os-emulation/`](./os-emulation) | `/chromium/bql`, `/chromium/stealth` |
 | Give the OpenAI and Claude Agent SDKs a Real Browser | [`agent-sdks-real-browser/`](./agent-sdks-real-browser) | Browserless MCP |
+| BAP with TypeScript — setup, Puppeteer comparison, CAPTCHA solving | [`bap-typescript/`](./bap-typescript) | `/chromium/bql` |
 
 ## Prerequisites
 
