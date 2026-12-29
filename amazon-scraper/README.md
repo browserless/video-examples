@@ -32,7 +32,7 @@ The script fetches an Amazon search page, extracts product URLs, then hits each 
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22.12 or newer (required by puppeteer-core 25)
 - A [Browserless](https://browserless.io) API token
 
 ### Setup

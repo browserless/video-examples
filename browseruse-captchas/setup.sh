@@ -15,7 +15,8 @@ fi
 
 echo "Installing dependencies..."
 .venv/bin/pip install --upgrade pip
-.venv/bin/pip install browser-use openai rich python-dotenv
+# browser-use 1.0 removed APIs used by main.py.
+.venv/bin/pip install "browser-use==0.13.14" openai rich python-dotenv
 
 cat <<'EOF'
 

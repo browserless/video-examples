@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "engines": {
-    "node": ">=22.9"
+    "node": ">=22.12.0"
   },
   "dependencies": {
     "@browserless.io/bap-ts": "^2.3.0",

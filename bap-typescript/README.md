@@ -17,7 +17,7 @@ connects to `/bql` endpoints, and those are stealth routes.
 
 ## Setup
 
-Requires Node.js 22.9+ and a Browserless API token from your
+Requires Node.js 22.12+ and a Browserless API token from your
 [account dashboard](https://browserless.io/account/).
 
 ```bash

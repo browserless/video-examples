@@ -28,6 +28,8 @@ navigate, wait for the solve, and proceed with the rest of the task.
 
 ## Setup
 
+`setup.sh` installs browser-use 0.13.14, which is compatible with the code shown in the video.
+
 ```bash
 ./setup.sh
 cp .env.example .env
